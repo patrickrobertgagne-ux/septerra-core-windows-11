@@ -1,0 +1,5 @@
+How to rebuild ddraw.dll
+1. git clone https://github.com/FunkyFr3sh/cnc-ddraw and check out 279a057
+2. Copy heap_guard.c into src and heap_guard.h into inc.
+3. git apply dllmain.patch
+4. make (i686-w64-mingw32-gcc)

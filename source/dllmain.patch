@@ -1,0 +1,20 @@
+diff --git a/src/dllmain.c b/src/dllmain.c
+index 8832177..84e0a29 100644
+--- a/src/dllmain.c
++++ b/src/dllmain.c
+@@ -8,6 +8,7 @@
+ #include "ddclipper.h"
+ #include "debug.h"
+ #include "config.h"
++#include "heap_guard.h"
+ #include "hook.h"
+ #include "indeo.h"
+ #include "utils.h"
+@@ -149,6 +150,7 @@ BOOL WINAPI DllMain(HANDLE hDll, DWORD dwReason, LPVOID lpReserved)
+         indeo_enable();
+         timeBeginPeriod(1);
+         hook_init();
++        heap_guard_init();
+         break;
+     }
+     case DLL_PROCESS_DETACH:
