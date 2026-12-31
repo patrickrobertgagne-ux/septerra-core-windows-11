@@ -1,0 +1,54 @@
+﻿SEPTERRA CORE POUR WINDOWS 11 (V1, SANS CHEATS)
+
+INSTALLER
+1. Ferme le jeu et extrais tout le zip (clic droit, Extract All).
+2. Double-clique sur Installer.cmd. Il trouve le jeu tout seul.
+3. Lance le jeu à partir de Steam, comme d'habitude.
+Si Windows affiche un avertissement : More info, puis Run anyway. Le fichier
+est du texte, tu peux le lire avec Notepad avant de le lancer.
+
+INSTALLER À LA MAIN (SANS LE .CMD)
+1. Dans Steam : clic droit sur Septerra Core, Manage, Browse local files.
+2. Copie dans ce dossier ce qu'il y a dans « files », à côté de septerra.exe.
+3. Ouvre le dossier « qt » du jeu, puis copie QuickTime.qts et QuickTime.qtp
+   à côté de septerra.exe.
+
+CE QUE LA PATCH CORRIGE
+- L'affichage : le jeu utilise DirectDraw, une technologie de 1999. Le fichier
+  ddraw.dll (cnc-ddraw) la remplace pour ce jeu seulement.
+- Les vidéos : le script du jeu copie QuickTime dans Windows avec la commande
+  « wmic », que Microsoft a retirée de Windows 11. L'installateur copie les
+  deux fichiers que ton jeu contient déjà, à côté de septerra.exe.
+- Un plantage en combat : le programme utilise parfois un bloc de mémoire qu'il
+  vient de libérer. La patch attend un peu avant de vraiment le libérer.
+
+CE QU'ELLE NE FAIT PAS
+- Aucun cheat : la vie, l'argent, les niveaux et les ennemis restent ceux du
+  jeu original.
+- Aucun fichier du jeu n'est remplacé ni fourni dans ce zip. Il faut posséder
+  le jeu sur Steam.
+- Steam et sa protection ne sont pas touchés.
+- Rien n'est installé dans Windows.
+
+TOUCHES UTILES
+Échap       passer une vidéo ou un dialogue
+Alt+Enter   plein écran ou fenêtre
+F5 / F8     sauvegarde rapide / recharger
+X           options (sauvegarder, charger, quitter)
+
+SI ÇA BLOQUE
+- Clic droit sur septerra.exe, Properties, Compatibility : tout décocher.
+- Message « Game has not been properly installed » : désinstalle et réinstalle
+  le jeu dans Steam, puis relance Installer.cmd.
+- Écran noir : ouvre ddraw.ini (dossier du jeu) et change renderer=auto pour
+  renderer=gdi.
+
+POUR TOUT ENLEVER
+Double-clique sur Desinstaller.cmd.
+
+CRÉDITS
+Patch gratuite et non officielle, sans lien avec Valve ni avec les
+propriétaires du jeu. ddraw.dll est cnc-ddraw 7.1, un logiciel libre de
+FunkyFr3sh (licence MIT), avec la protection contre le plantage. Le code
+ajouté est dans le dossier « source ».
+https://github.com/FunkyFr3sh/cnc-ddraw
