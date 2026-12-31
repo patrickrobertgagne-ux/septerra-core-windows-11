@@ -47,7 +47,9 @@ Nothing is installed in Windows, and Steam and its protection are not touched.
 - "Game has not been properly installed": uninstall and reinstall the game in Steam, then run `Installer.cmd` again.
 - Black screen: open `ddraw.ini` in the game folder and change `renderer=auto` to `renderer=gdi`.
 
-Still stuck? Open an issue here and tell me your Windows version and what you see.
+## Support
+
+I actively support this patch. If you find a bug, open an [issue](https://github.com/patrickrobertgagne-ux/septerra-core-windows-11/issues) with your Windows version and what you see, and I will fix it quickly.
 
 ## Remove
 
